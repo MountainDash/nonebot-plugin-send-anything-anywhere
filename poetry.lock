@@ -1242,20 +1242,21 @@ nonebot2 = ">=2.2.1,<3.0.0"
 
 [[package]]
 name = "nonebot-adapter-feishu"
-version = "2.6.1"
+version = "2.7.2"
 description = "feishu(larksuite) adapter for nonebot2"
 optional = false
-python-versions = "<4.0,>=3.9"
+python-versions = "<4.0,>=3.10"
 groups = ["adapters"]
 files = [
-    {file = "nonebot_adapter_feishu-2.6.1-py3-none-any.whl", hash = "sha256:db023b6b5e8ae96ec3654b65095b02daae84e16082a02dd2b2d186b3a9c7bb09"},
-    {file = "nonebot_adapter_feishu-2.6.1.tar.gz", hash = "sha256:5b16c3d3a64fb4f6bc7279d7569c1225283b2a779ac99bc64c0fe56b33c4d1e4"},
+    {file = "nonebot_adapter_feishu-2.7.2-py3-none-any.whl", hash = "sha256:14ffc2f2d6c18810dd694238268fcad1b5c84d01ee6fd5f7a41178852564c5c9"},
+    {file = "nonebot_adapter_feishu-2.7.2.tar.gz", hash = "sha256:75a11599300b4f39a4e62e21894680f5ed89a063df8225b4708d3b4a22a126d6"},
 ]
 
 [package.dependencies]
-cashews = ">=7.0.0,<8.0.0"
-nonebot2 = ">=2.2.0,<3.0.0"
-pycryptodome = ">=3.18.0,<4.0.0"
+cashews = ">=7.0,<8.0"
+nonebot2 = ">=2.2,<3.0"
+protobuf = ">=7.34,<8.0"
+pycryptodome = ">=3.18,<4.0"
 
 [[package]]
 name = "nonebot-adapter-kaiheila"
@@ -1715,6 +1716,24 @@ files = [
     {file = "propcache-0.5.4-cp315-cp315t-win_arm64.whl", hash = "sha256:dc4242ca653c9b30ab51c5f8193323e7bc0928f897ee9103201e59a43abcb72e"},
     {file = "propcache-0.5.4-py3-none-any.whl", hash = "sha256:62c60aec739ed00124573cce1178138fd690c7676352d67a37328c1cf51d7468"},
     {file = "propcache-0.5.4.tar.gz", hash = "sha256:ff6b113f50bc066a698db5d944d2c6dc7507168dd3341e255a8892fd0715a558"},
+]
+
+[[package]]
+name = "protobuf"
+version = "7.37.0"
+description = ""
+optional = false
+python-versions = ">=3.10"
+groups = ["adapters"]
+files = [
+    {file = "protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl", hash = "sha256:707d3e47a92fa0756dba406fef964afd19b43983dbeb95fda408c9915b78cd18"},
+    {file = "protobuf-7.37.0-cp310-abi3-manylinux2014_aarch64.whl", hash = "sha256:368db08a4a6eacc7e49aef867bda17fb7c41cf1e96acab55dd199647717a5a9c"},
+    {file = "protobuf-7.37.0-cp310-abi3-manylinux2014_s390x.whl", hash = "sha256:b6d0f41c620fb91af78294a053783a49ae4c7a4a85d6aa64924cefe8af875441"},
+    {file = "protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl", hash = "sha256:b711b8fea9ed92527a2239b1fc22b6f70a05ef1d58ff602d4698e35f10b271c7"},
+    {file = "protobuf-7.37.0-cp310-abi3-win32.whl", hash = "sha256:863bc93c80781ae600eddd3b64f8a92a483585920c46283011fc88c647f9bc63"},
+    {file = "protobuf-7.37.0-cp310-abi3-win_amd64.whl", hash = "sha256:ede61b5c93df06bbb412067ea5b07cd150e1eddafe368a4434186947a4ae4522"},
+    {file = "protobuf-7.37.0-py3-none-any.whl", hash = "sha256:34913c332e903b77d163aa93648243d050ad93687dae8fdd4ea88a0a88911e6f"},
+    {file = "protobuf-7.37.0.tar.gz", hash = "sha256:0d80590cc4d9a7b0ef96537fe9e4dcb5abc9219eea11c8f1db59156940a8ea68"},
 ]
 
 [[package]]
@@ -2991,4 +3010,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10, <4.0"
-content-hash = "a9c9bc5e8cbc71c296f3d4363478acc06b99764a3838733b269296bf5f13ac5d"
+content-hash = "1de51c63ed75cbdcb2f6756ee86e2d19a8933033ddb9247b034941bf1cc24d40"
